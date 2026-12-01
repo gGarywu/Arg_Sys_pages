@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-11-18",
+  "updated_at": "2026-12-02",
   "whats_new": [
+    {
+      "date": "2026-12-02",
+      "title": "資料一覧を更新しました",
+      "description": "追加32件、削除0件、名称・分類・リンク変更0件を反映しました。16分類・542件を掲載しています。"
+    },
     {
       "date": "2026-11-18",
       "title": "資料一覧を更新しました",
@@ -151,6 +156,35 @@
             "医薬品化学_第5回_文字起こし（再生HTML）.html": "https://drive.google.com/file/d/1JrulGfyKRUdytJMXSWmF76leHuxVPsm1/view?usp=drivesdk",
             "医薬品化学_第5回_録音.m4a": "https://drive.google.com/file/d/1cRc6GE1o43FQ-exQlbfvm72TBh--SZqW/view?usp=drivesdk"
           }
+        },
+        {
+          "name": "第6回",
+          "files": [
+            "医薬品化学　６回目　録音データ.m4a"
+          ],
+          "file_links": {
+            "医薬品化学　６回目　録音データ.m4a": "https://drive.google.com/file/d/1UvhJOZfSM0DaAPm9KpB1pk_p1uadRTnF/view?usp=drivesdk"
+          }
+        },
+        {
+          "name": "第7回",
+          "files": [
+            "医薬品化学　７回目　録音データ①.m4a",
+            "医薬品化学　７回目　録音データ②.m4a"
+          ],
+          "file_links": {
+            "医薬品化学　７回目　録音データ①.m4a": "https://drive.google.com/file/d/1twIJL-wi1XZ5nvNG0ZbszXIY0ss0gf3y/view?usp=drivesdk",
+            "医薬品化学　７回目　録音データ②.m4a": "https://drive.google.com/file/d/1VZYyu9hzBmh08jWClpffcvuqyOSavXBR/view?usp=drivesdk"
+          }
+        },
+        {
+          "name": "第8回",
+          "files": [
+            "医薬品化学　8回目　録音データ.m4a"
+          ],
+          "file_links": {
+            "医薬品化学　8回目　録音データ.m4a": "https://drive.google.com/file/d/1FtZzjG9PHN_LJxEzsA7akxmAxvRu4kvV/view?usp=drivesdk"
+          }
         }
       ]
     },
@@ -280,6 +314,17 @@
             "衛生化学1_第7回_文字起こし（再生HTML）.html": "https://drive.google.com/file/d/1Po9V8PVQus-mMmtOvAdXUfeYRf0dagj9/view?usp=drivesdk",
             "衛生化学1_第7回_文字起こし（講義資料照合・校訂版）.txt": "https://drive.google.com/file/d/1Kym47SsR1A7llX4G1swrQMV97FyvM07G/view?usp=drivesdk",
             "衛生化学1_第7回_録音.m4a": "https://drive.google.com/file/d/1-Zmt77L6hzBA0lGuvsLVO2Dh_ueiPkjY/view?usp=drivesdk"
+          }
+        },
+        {
+          "name": "第8回",
+          "files": [
+            "衛生　第8回.m4a",
+            "衛生化学１　8回目　録音データ.m4a"
+          ],
+          "file_links": {
+            "衛生　第8回.m4a": "https://drive.google.com/file/d/1B6F0TuIsRrjF6jzUgnOVP6xSMUd9W_2g/view?usp=drivesdk",
+            "衛生化学１　8回目　録音データ.m4a": "https://drive.google.com/file/d/19bve5BEDENotuBspn0b89eCishIPGuUz/view?usp=drivesdk"
           }
         }
       ]
@@ -429,6 +474,36 @@
             "構造化学_第6回_文字起こし（再生HTML）.html": "https://drive.google.com/file/d/14FdwEHsfuqykYQ2tPhfeP6zO2OCUx2VB/view?usp=drivesdk",
             "構造化学_第6回_文字起こし（講義資料照合・部分校訂版）.txt": "https://drive.google.com/file/d/17RJ4CQ_9KZebl3_RweCQGZRaHF002yQF/view?usp=drivesdk",
             "構造化学_第6回_録音.m4a": "https://drive.google.com/file/d/1g8rscZudT4VIduOjEPgkiD3tLYrTQ5ch/view?usp=drivesdk"
+          }
+        },
+        {
+          "name": "第7回",
+          "files": [
+            "構造　第7回.m4a",
+            "構造　第7回.txt",
+            "構造　第7回_replay.html",
+            "構造　第7回_timestamped.txt"
+          ],
+          "file_links": {
+            "構造　第7回.m4a": "https://drive.google.com/file/d/1TGLg2OrrfguN-xLNidPSiAkrq8BnmDnS/view?usp=drivesdk",
+            "構造　第7回.txt": "https://drive.google.com/file/d/1vGBEeew3T00Ml2OSfzAvG1lqypPdmK6s/view?usp=drivesdk",
+            "構造　第7回_replay.html": "https://drive.google.com/file/d/1-2fMP6yCnSyZXlM6yr5ozU-Ya3cFatot/view?usp=drivesdk",
+            "構造　第7回_timestamped.txt": "https://drive.google.com/file/d/12OOJaiBh_kkPg4yHRBct4je3qv_7tsra/view?usp=drivesdk"
+          }
+        },
+        {
+          "name": "第8回",
+          "files": [
+            "構造　第8回.m4a",
+            "構造　第8回.txt",
+            "構造　第8回_replay.html",
+            "構造　第8回_timestamped.txt"
+          ],
+          "file_links": {
+            "構造　第8回.m4a": "https://drive.google.com/file/d/1NTK4P1_nYwQDHdkYxpqLatbc3TbLFbYm/view?usp=drivesdk",
+            "構造　第8回.txt": "https://drive.google.com/file/d/1MxO8Ghdy59vEVdvhc4muBV7Xl_fy9WV_/view?usp=drivesdk",
+            "構造　第8回_replay.html": "https://drive.google.com/file/d/1Z-qTBXagl_Qfb7oABdijmV4cCqd__ioT/view?usp=drivesdk",
+            "構造　第8回_timestamped.txt": "https://drive.google.com/file/d/1BdOGQ-8P-g4u2RCVFr21xODwdDAGBrlD/view?usp=drivesdk"
           }
         }
       ]
@@ -586,7 +661,8 @@
             "構造薬学実習_物理化学_項目4_オンライン実験結果（フルオレセイン・蛍光消光）.pdf",
             "構造薬学実習_物理化学_項目4_レポート課題（フルオレセイン・タンパク質蛍光消光）.pdf",
             "構造薬学実習_物理化学_項目4_参考資料1・タンパク質配列と蛍光消光（Stern-Volmer）.pdf",
-            "構造薬学実習_物理化学_項目4_参考資料2・蛍光スペクトルの応用（rev）.pdf"
+            "構造薬学実習_物理化学_項目4_参考資料2・蛍光スペクトルの応用（rev）.pdf",
+            "物理化学実習　項目４.m4a"
           ],
           "file_links": {
             "構造薬学実習_物理化学_項目4_1_蛍光実習の概要.mp4": "https://drive.google.com/file/d/1qgM9ZbVQ-QblT7XjdKsLvi5HwVLf5n5o/view?usp=drivesdk",
@@ -596,7 +672,8 @@
             "構造薬学実習_物理化学_項目4_オンライン実験結果（フルオレセイン・蛍光消光）.pdf": "https://drive.google.com/file/d/1XmiliyROJrCyMs-rwGe1C-hbJex3WDYQ/view?usp=drivesdk",
             "構造薬学実習_物理化学_項目4_レポート課題（フルオレセイン・タンパク質蛍光消光）.pdf": "https://drive.google.com/file/d/1tdeBbYT-g8RuiTPh-N9qxQZ4g_16NW4I/view?usp=drivesdk",
             "構造薬学実習_物理化学_項目4_参考資料1・タンパク質配列と蛍光消光（Stern-Volmer）.pdf": "https://drive.google.com/file/d/1KzS6NAsTIitlbOtj3nEY0WI8qOzDbSqz/view?usp=drivesdk",
-            "構造薬学実習_物理化学_項目4_参考資料2・蛍光スペクトルの応用（rev）.pdf": "https://drive.google.com/file/d/1RNv2bsgDgg0btMpa2csjjVzsTkhCh5FU/view?usp=drivesdk"
+            "構造薬学実習_物理化学_項目4_参考資料2・蛍光スペクトルの応用（rev）.pdf": "https://drive.google.com/file/d/1RNv2bsgDgg0btMpa2csjjVzsTkhCh5FU/view?usp=drivesdk",
+            "物理化学実習　項目４.m4a": "https://drive.google.com/file/d/1tdYSKormZrXS_ow7iE9C-GxZ0aFFcor6/view?usp=drivesdk"
           }
         },
         {
@@ -621,14 +698,18 @@
             "構造薬学実習_物理化学_項目6_2_赤外吸収スペクトル・実験動画.mp4",
             "構造薬学実習_物理化学_項目6_赤外吸収スペクトル・レポート課題（2026年度）.pdf",
             "構造薬学実習_物理化学_項目6_赤外吸収スペクトル演習（2026年度）.pdf",
-            "構造薬学実習_物理化学_項目6_赤外スペクトル測定例（空気・CS2・ベンズヒドロール）.pdf"
+            "構造薬学実習_物理化学_項目6_赤外スペクトル測定例（空気・CS2・ベンズヒドロール）.pdf",
+            "物理化学実習　項目６ー１.m4a",
+            "物理化学実習　項目６ー２.m4a"
           ],
           "file_links": {
             "構造薬学実習_物理化学_項目6_1_赤外吸収スペクトル・実習書解説.mp4": "https://drive.google.com/file/d/1GZ2dvXiWG6jw49w9FuNYGzq3eC2EAI0a/view?usp=drivesdk",
             "構造薬学実習_物理化学_項目6_2_赤外吸収スペクトル・実験動画.mp4": "https://drive.google.com/file/d/1JgUKWBAtl1bSK2KoR-kUNsjzzhTpvtL7/view?usp=drivesdk",
             "構造薬学実習_物理化学_項目6_赤外吸収スペクトル・レポート課題（2026年度）.pdf": "https://drive.google.com/file/d/1wR6jJo7DUFtPiXtLnKY8oGR00q3OVIKy/view?usp=drivesdk",
             "構造薬学実習_物理化学_項目6_赤外吸収スペクトル演習（2026年度）.pdf": "https://drive.google.com/file/d/1b-pCsp8LOz_eDxvm3WgZgQfAAHop1KKv/view?usp=drivesdk",
-            "構造薬学実習_物理化学_項目6_赤外スペクトル測定例（空気・CS2・ベンズヒドロール）.pdf": "https://drive.google.com/file/d/169Ph2OI70zLc8-xLD0S-qfLk6JOTd8DH/view?usp=drivesdk"
+            "構造薬学実習_物理化学_項目6_赤外スペクトル測定例（空気・CS2・ベンズヒドロール）.pdf": "https://drive.google.com/file/d/169Ph2OI70zLc8-xLD0S-qfLk6JOTd8DH/view?usp=drivesdk",
+            "物理化学実習　項目６ー１.m4a": "https://drive.google.com/file/d/17tX0xbJVFbVrBYo-N47TJIP-cYSWfouB/view?usp=drivesdk",
+            "物理化学実習　項目６ー２.m4a": "https://drive.google.com/file/d/1Qhsb64HMDr1r-tthUTJB8UAsdW2mxokT/view?usp=drivesdk"
           }
         }
       ]
@@ -669,6 +750,24 @@
             "生化学4_第4回_補足資料（ベーシック生化学p155）.pdf": "https://drive.google.com/file/d/1GYJdghsQQjVTzksgJ2Cz_S0sBjVSoCWD/view?usp=drivesdk",
             "生化学4_第4回_補足資料（ルビスコ・炭酸固定とATP・NADPH）.pdf": "https://drive.google.com/file/d/1eNMYZHBHBxdxA_gcbbYKvc3KBshLLRX1/view?usp=drivesdk",
             "生化学4_第4回_電子伝達・酸化的リン酸化・ペントースリン酸回路.pdf": "https://drive.google.com/file/d/10iQc-NpT6btbo6BKz4ysCnK_CWEqM9it/view?usp=drivesdk"
+          }
+        },
+        {
+          "name": "第8回",
+          "files": [
+            "生化学　第8回.m4a"
+          ],
+          "file_links": {
+            "生化学　第8回.m4a": "https://drive.google.com/file/d/1UrTzxmg_hVH7BzVzQ1SwVNPkgP2cWgGJ/view?usp=drivesdk"
+          }
+        },
+        {
+          "name": "第9回",
+          "files": [
+            "生化学　第9回.m4a"
+          ],
+          "file_links": {
+            "生化学　第9回.m4a": "https://drive.google.com/file/d/1F3S7ylLZf63EzYKOZGq2Qi-8VRbbt4fy/view?usp=drivesdk"
           }
         }
       ]
@@ -814,6 +913,24 @@
             "物理化学2_第6回_文字起こし（再生HTML）.html": "https://drive.google.com/file/d/1O0_IdwVJCJOI7q-IKFF-Kfc0QoTY-Utz/view?usp=drivesdk",
             "物理化学2_第6回_録音.m4a": "https://drive.google.com/file/d/1FGaNZPvfZvIT25KTmjXDoAOgSH0YgX5k/view?usp=drivesdk"
           }
+        },
+        {
+          "name": "第7回",
+          "files": [
+            "物理化学　第7回.m4a"
+          ],
+          "file_links": {
+            "物理化学　第7回.m4a": "https://drive.google.com/file/d/1bd3yXhQ_CGmccXyfiWqwgzbWpStraCmR/view?usp=drivesdk"
+          }
+        },
+        {
+          "name": "第8回",
+          "files": [
+            "物理化学　第8回.m4a"
+          ],
+          "file_links": {
+            "物理化学　第8回.m4a": "https://drive.google.com/file/d/1bClsLk3Vu8BgL87ZVcZJsQojPUOYemuf/view?usp=drivesdk"
+          }
         }
       ]
     },
@@ -925,6 +1042,24 @@
             "分析化学2_第6回_文字起こし（再生HTML）.html": "https://drive.google.com/file/d/1VZsnLBVjdsBqcrNXk3FoZFyGzi0_A9g9/view?usp=drivesdk",
             "分析化学2_第6回_文字起こし（講義資料照合・部分校訂版）.txt": "https://drive.google.com/file/d/1czRjdtCyEpqM10KolMlF0Fi7xfDzlloH/view?usp=drivesdk",
             "分析化学2_第6回_録音.m4a": "https://drive.google.com/file/d/1YjEnAxpTaYQhAk6qvGF_7X9RDYlG3YGb/view?usp=drivesdk"
+          }
+        },
+        {
+          "name": "第7回",
+          "files": [
+            "分析　第7回.m4a"
+          ],
+          "file_links": {
+            "分析　第7回.m4a": "https://drive.google.com/file/d/1QHiulsaxlrknJPMLSZuV67XVQeagGyjy/view?usp=drivesdk"
+          }
+        },
+        {
+          "name": "第8回",
+          "files": [
+            "分析　第8回.m4a"
+          ],
+          "file_links": {
+            "分析　第8回.m4a": "https://drive.google.com/file/d/1in-bep6NQg83hKxc6U0X8SxAllDnwZN5/view?usp=drivesdk"
           }
         }
       ]
@@ -1046,6 +1181,24 @@
             "放射化学_第7回_文字起こし（タイムスタンプ付き）.txt": "https://drive.google.com/file/d/1j5qQjtfW1SUqETCpuK-lsKof65JlIred/view?usp=drivesdk",
             "放射化学_第7回_文字起こし（再生HTML）.html": "https://drive.google.com/file/d/11QkNNOWkEtgf1-f4_m9wSYoZ2bRgmUwj/view?usp=drivesdk",
             "放射化学_第7回_録音.m4a": "https://drive.google.com/file/d/1v8z5aVs6c5m0ssyXLxLc_fW8ufKoXMfw/view?usp=drivesdk"
+          }
+        },
+        {
+          "name": "第8回",
+          "files": [
+            "放射　第8回.m4a"
+          ],
+          "file_links": {
+            "放射　第8回.m4a": "https://drive.google.com/file/d/10vlbq5VsGVM3aj34XVWd6KzUdDWPKRyb/view?usp=drivesdk"
+          }
+        },
+        {
+          "name": "第9回",
+          "files": [
+            "放射　第9回.m4a"
+          ],
+          "file_links": {
+            "放射　第9回.m4a": "https://drive.google.com/file/d/1jb9UOFOd3YTuv_Egys82LCRvOQXBLWVO/view?usp=drivesdk"
           }
         }
       ]
@@ -1401,6 +1554,15 @@
             "薬品構造解析学_第6回_文字起こし（再生HTML）.html": "https://drive.google.com/file/d/1R018rm_QOeAlUpXGI31ccrSqXZ_5NDgc/view?usp=drivesdk",
             "薬品構造解析学_第6回_録音.m4a": "https://drive.google.com/file/d/1KdcFDMkQQrXgJGF39NcJmsAqYvI06d7R/view?usp=drivesdk"
           }
+        },
+        {
+          "name": "第7回",
+          "files": [
+            "薬品構造解析学　７回目.m4a"
+          ],
+          "file_links": {
+            "薬品構造解析学　７回目.m4a": "https://drive.google.com/file/d/1AAC3IlJH3bzkMONsrQfRyDR9GFZCFBam/view?usp=drivesdk"
+          }
         }
       ]
     },
@@ -1523,10 +1685,25 @@
         {
           "name": "第6回",
           "files": [
-            "薬理学3_第6回_録音.m4a"
+            "薬理学3_第6回_録音.m4a",
+            "薬理学3_第6回_録音.txt",
+            "薬理学3_第6回_録音_replay.html",
+            "薬理学3_第6回_録音_timestamped.txt"
           ],
           "file_links": {
-            "薬理学3_第6回_録音.m4a": "https://drive.google.com/file/d/1r6Vl2J0mHZQ397TxIVEDf0DjMYcL01sF/view?usp=drivesdk"
+            "薬理学3_第6回_録音.m4a": "https://drive.google.com/file/d/1r6Vl2J0mHZQ397TxIVEDf0DjMYcL01sF/view?usp=drivesdk",
+            "薬理学3_第6回_録音.txt": "https://drive.google.com/file/d/1iquk7S0M1ERGbAqH0_8D1ZzIYyQKK76v/view?usp=drivesdk",
+            "薬理学3_第6回_録音_replay.html": "https://drive.google.com/file/d/1qI909UEKvE3KJGUsgXEdqpo6xw76O1Rr/view?usp=drivesdk",
+            "薬理学3_第6回_録音_timestamped.txt": "https://drive.google.com/file/d/1_Em5Qct9OBsFb45Ha6N971pP0SLRc2BA/view?usp=drivesdk"
+          }
+        },
+        {
+          "name": "第7回",
+          "files": [
+            "薬理３＿7回目＿録音データ.m4a"
+          ],
+          "file_links": {
+            "薬理３＿7回目＿録音データ.m4a": "https://drive.google.com/file/d/1eErzbQb1JYEMzNY_ZudgZj_EgLX4DzMG/view?usp=drivesdk"
           }
         }
       ]
@@ -1670,6 +1847,15 @@
             "有機化学4_第6回_文字起こし（タイムスタンプ付き）.txt": "https://drive.google.com/file/d/1b5rpF_gIyGGRuCr7k94_zIZu1C8Js65y/view?usp=drivesdk",
             "有機化学4_第6回_文字起こし（再生HTML）.html": "https://drive.google.com/file/d/1GSlfk03rSfaIxpA0mnpYKd30EMByQD4S/view?usp=drivesdk",
             "有機化学4_第6回_録音.m4a": "https://drive.google.com/file/d/1--PcNnASLDiSVB-5Q6hDQKsqYn0-CQK0/view?usp=drivesdk"
+          }
+        },
+        {
+          "name": "第7回",
+          "files": [
+            "有機　第7回.m4a"
+          ],
+          "file_links": {
+            "有機　第7回.m4a": "https://drive.google.com/file/d/1Z0OKeYpxNsohD3OuSqyl9cZI7edeI_Sv/view?usp=drivesdk"
           }
         }
       ]
@@ -1832,12 +2018,14 @@
           "files": [
             "00_ファイル一覧.csv",
             "00_案内.txt",
-            "log_2026-11-18.csv"
+            "log_2026-11-18.csv",
+            "物理化学実習_項目1-3_最速レポートToDo_2026-11-19"
           ],
           "file_links": {
             "00_ファイル一覧.csv": "https://drive.google.com/file/d/1L53E_OOZaWFLk7wWJUGdL74Po8YbGXdj/view?usp=drivesdk",
             "00_案内.txt": "https://drive.google.com/file/d/1grt-0EodqpQ7CnAKQXqxXgfTWZ8PLOHt/view?usp=drivesdk",
-            "log_2026-11-18.csv": "https://drive.google.com/file/d/1_UB0Pf6iWy31jiAK1jQusTUu69pirqDm/view?usp=drivesdk"
+            "log_2026-11-18.csv": "https://drive.google.com/file/d/1_UB0Pf6iWy31jiAK1jQusTUu69pirqDm/view?usp=drivesdk",
+            "物理化学実習_項目1-3_最速レポートToDo_2026-11-19": "https://docs.google.com/document/d/1RtPhBePWoHSr8vcc2f1T50ruBwFWCa_Q6N5JmL9laho/edit?usp=drivesdk"
           }
         },
         {
