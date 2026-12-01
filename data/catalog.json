@@ -4,6 +4,11 @@
     {
       "date": "2026-12-02",
       "title": "資料一覧を更新しました",
+      "description": "追加17件、削除0件、名称・分類・リンク変更0件を反映しました。16分類・559件を掲載しています。"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "資料一覧を更新しました",
       "description": "追加32件、削除0件、名称・分類・リンク変更0件を反映しました。16分類・542件を掲載しています。"
     },
     {
@@ -363,7 +368,8 @@
             "構造化学_第1回_文字起こし.txt",
             "構造化学_第1回_文字起こし用語修正記録.pdf",
             "構造化学_第1回_録音（2）.m4a",
-            "構造化学_第1回_録音.m4a"
+            "構造化学_第1回_録音.m4a",
+            "構造化学2026ミニテスト1.pdf"
           ],
           "file_links": {
             "構造化学_第1回_復習ガイド（光の基礎・電子状態・吸光度）.pdf": "https://drive.google.com/file/d/1inXEf1wSSUBmk4rLoh0uGif7ZYd8NUGF/view?usp=drivesdk",
@@ -373,7 +379,8 @@
             "構造化学_第1回_文字起こし.txt": "https://drive.google.com/file/d/184vGv6xdCTSso6uCArMKyOBW1PgATHT_/view?usp=drivesdk",
             "構造化学_第1回_文字起こし用語修正記録.pdf": "https://drive.google.com/file/d/1cRGf7kAB2cJ6zS1NdkB5_ius4v6c63DE/view?usp=drivesdk",
             "構造化学_第1回_録音（2）.m4a": "https://drive.google.com/file/d/1WtfFdS0LpJ90aKIugxYvT1CPxi7ADJjU/view?usp=drivesdk",
-            "構造化学_第1回_録音.m4a": "https://drive.google.com/file/d/1cNEEZ5fKQfMHhZIYUBXMdICq9c5lh_NL/view?usp=drivesdk"
+            "構造化学_第1回_録音.m4a": "https://drive.google.com/file/d/1cNEEZ5fKQfMHhZIYUBXMdICq9c5lh_NL/view?usp=drivesdk",
+            "構造化学2026ミニテスト1.pdf": "https://drive.google.com/file/d/1rBNwq4ULAVZli9cmMcmXIcO6jeOAaCeT/view?usp=drivesdk"
           }
         },
         {
@@ -384,7 +391,8 @@
             "構造化学_第2回_文字起こし（タイムスタンプ付き）.txt",
             "構造化学_第2回_文字起こし（校訂済）.txt",
             "構造化学_第2回_画像.jpg",
-            "構造化学_第2回_録音.m4a"
+            "構造化学_第2回_録音.m4a",
+            "ＹＵＨＳＩＮ ＷＵ - 構造化学2026ミニテスト2.pdf"
           ],
           "file_links": {
             "構造化学_第2回_復習ガイド（Lambert-Beer則・遷移・振動構造）.pdf": "https://drive.google.com/file/d/1zyOIbeT5-OR807tjNoTHeri2eTtIfk0u/view?usp=drivesdk",
@@ -392,7 +400,8 @@
             "構造化学_第2回_文字起こし（タイムスタンプ付き）.txt": "https://drive.google.com/file/d/1g-jtgzi2HVFk_wzQGLVoA4vytL-wTTB-/view?usp=drivesdk",
             "構造化学_第2回_文字起こし（校訂済）.txt": "https://drive.google.com/file/d/1Oe1rmQ3kBC-WouSM255Oq985TSg5RCUE/view?usp=drivesdk",
             "構造化学_第2回_画像.jpg": "https://drive.google.com/file/d/1FR7pHBjXbypgwwAjToQqeXkIFbrzkrfq/view?usp=drivesdk",
-            "構造化学_第2回_録音.m4a": "https://drive.google.com/file/d/1rH0tcZAZc9-Ps-IgCwzWOCfv2sJTz1sb/view?usp=drivesdk"
+            "構造化学_第2回_録音.m4a": "https://drive.google.com/file/d/1rH0tcZAZc9-Ps-IgCwzWOCfv2sJTz1sb/view?usp=drivesdk",
+            "ＹＵＨＳＩＮ ＷＵ - 構造化学2026ミニテスト2.pdf": "https://drive.google.com/file/d/1kjFhTB6PeAsOXT1kN0vAtQ3kLUKH5BiN/view?usp=drivesdk"
           }
         },
         {
@@ -411,14 +420,16 @@
             "構造化学_第3回_文字起こし（タイムスタンプ付き）.txt",
             "構造化学_第3回_文字起こし.txt",
             "構造化学_第3回_文字起こし（講義資料照合・校訂版）.txt",
-            "構造化学_第3回_録音.m4a"
+            "構造化学_第3回_録音.m4a",
+            "構造化学2026ミニテスト3.pdf"
           ],
           "file_links": {
             "構造化学_第3回_授業の要点・復習ノート.txt": "https://drive.google.com/file/d/1G6Nb9KE83IKtR2HirgVzaas5WTEW6KVz/view?usp=drivesdk",
             "構造化学_第3回_文字起こし（タイムスタンプ付き）.txt": "https://drive.google.com/file/d/1yPZTp8iCn6NxFzaYGZa6zl5ykJJw23a8/view?usp=drivesdk",
             "構造化学_第3回_文字起こし.txt": "https://drive.google.com/file/d/1gbo7_1qiy84N7NUs9mity1xvbhcy97mW/view?usp=drivesdk",
             "構造化学_第3回_文字起こし（講義資料照合・校訂版）.txt": "https://drive.google.com/file/d/1yTsnRvWEKAV6mocyVfYI8KwfpTO7Tp5i/view?usp=drivesdk",
-            "構造化学_第3回_録音.m4a": "https://drive.google.com/file/d/16t5JdvewbQ91fAwlbm6SOuuvtr_yUKTj/view?usp=drivesdk"
+            "構造化学_第3回_録音.m4a": "https://drive.google.com/file/d/16t5JdvewbQ91fAwlbm6SOuuvtr_yUKTj/view?usp=drivesdk",
+            "構造化学2026ミニテスト3.pdf": "https://drive.google.com/file/d/12flVyre8-Cxvhr2EXxcaCAui7XGKsIrz/view?usp=drivesdk"
           }
         },
         {
@@ -429,7 +440,8 @@
             "構造化学_第4回_文字起こし（再生HTML）.html",
             "構造化学_第4回_文字起こし.txt",
             "構造化学_第4回_文字起こし（講義資料照合・校訂版）.txt",
-            "構造化学_第4回_録音.m4a"
+            "構造化学_第4回_録音.m4a",
+            "構造化学2026ミニテスト4.pdf"
           ],
           "file_links": {
             "構造化学_第4回_授業の要点・復習ノート.txt": "https://drive.google.com/file/d/1iB7RhFDgzxlnKYK-PKsyNFrGHqFyFWsk/view?usp=drivesdk",
@@ -437,7 +449,8 @@
             "構造化学_第4回_文字起こし（再生HTML）.html": "https://drive.google.com/file/d/1xrIuQy84FwoJctXJ1D9b5za28t_i4r6r/view?usp=drivesdk",
             "構造化学_第4回_文字起こし.txt": "https://drive.google.com/file/d/1JsPvgXw4rtQKaFigaqffjw5x-HGvDr52/view?usp=drivesdk",
             "構造化学_第4回_文字起こし（講義資料照合・校訂版）.txt": "https://drive.google.com/file/d/1q468fkrn69dJoakO_JZnI499CNv4y0Xq/view?usp=drivesdk",
-            "構造化学_第4回_録音.m4a": "https://drive.google.com/file/d/1khjTAnFGn-flEK-K4AKaYSgWTIzt_FbC/view?usp=drivesdk"
+            "構造化学_第4回_録音.m4a": "https://drive.google.com/file/d/1khjTAnFGn-flEK-K4AKaYSgWTIzt_FbC/view?usp=drivesdk",
+            "構造化学2026ミニテスト4.pdf": "https://drive.google.com/file/d/1gpk2a9F43-bjH78U-ocaiOUJ1fEQ4LKZ/view?usp=drivesdk"
           }
         },
         {
@@ -448,7 +461,8 @@
             "構造化学_第5回_文字起こし（タイムスタンプ付き）.txt",
             "構造化学_第5回_文字起こし（再生HTML）.html",
             "構造化学_第5回_文字起こし（講義資料照合・校訂版）.txt",
-            "構造化学_第5回_録音.m4a"
+            "構造化学_第5回_録音.m4a",
+            "構造化学2026ミニテスト5.pdf"
           ],
           "file_links": {
             "構造化学_第5回_授業の要点・復習ノート.txt": "https://drive.google.com/file/d/1Gt9VIaPp6QqEnvNH1c7fMrtBCcCapV7M/view?usp=drivesdk",
@@ -456,7 +470,8 @@
             "構造化学_第5回_文字起こし（タイムスタンプ付き）.txt": "https://drive.google.com/file/d/1bpN6azkbpBaUDPXMxY1em6iCZYqkF45S/view?usp=drivesdk",
             "構造化学_第5回_文字起こし（再生HTML）.html": "https://drive.google.com/file/d/1bXkgocl2t1Hgy_pkhcojm2TkuSIuvFsU/view?usp=drivesdk",
             "構造化学_第5回_文字起こし（講義資料照合・校訂版）.txt": "https://drive.google.com/file/d/1h3oMOEqVOwZ-5TmOsyVD9VyxgGLKWAcZ/view?usp=drivesdk",
-            "構造化学_第5回_録音.m4a": "https://drive.google.com/file/d/1SZPA5PZnh6r7yi_T-Ka-IBJq3bNHqVsG/view?usp=drivesdk"
+            "構造化学_第5回_録音.m4a": "https://drive.google.com/file/d/1SZPA5PZnh6r7yi_T-Ka-IBJq3bNHqVsG/view?usp=drivesdk",
+            "構造化学2026ミニテスト5.pdf": "https://drive.google.com/file/d/178BmtJGz70AeyTkZJfTG2xc0UBRL5KQn/view?usp=drivesdk"
           }
         },
         {
@@ -466,14 +481,18 @@
             "構造化学_第6回_文字起こし（タイムスタンプ付き）.txt",
             "構造化学_第6回_文字起こし（再生HTML）.html",
             "構造化学_第6回_文字起こし（講義資料照合・部分校訂版）.txt",
-            "構造化学_第6回_録音.m4a"
+            "構造化学_第6回_録音.m4a",
+            "構造第６回.pdf",
+            "第6回構造化学_ミニテスト.pdf"
           ],
           "file_links": {
             "構造化学_第6回_文字起こし.txt": "https://drive.google.com/file/d/1vi7ieWjLDu7qGP6fRKqkRJGf1A3t9mQz/view?usp=drivesdk",
             "構造化学_第6回_文字起こし（タイムスタンプ付き）.txt": "https://drive.google.com/file/d/1rw6msuvU8EMShfZ2kjU5y9vFfbzS9vrd/view?usp=drivesdk",
             "構造化学_第6回_文字起こし（再生HTML）.html": "https://drive.google.com/file/d/14FdwEHsfuqykYQ2tPhfeP6zO2OCUx2VB/view?usp=drivesdk",
             "構造化学_第6回_文字起こし（講義資料照合・部分校訂版）.txt": "https://drive.google.com/file/d/17RJ4CQ_9KZebl3_RweCQGZRaHF002yQF/view?usp=drivesdk",
-            "構造化学_第6回_録音.m4a": "https://drive.google.com/file/d/1g8rscZudT4VIduOjEPgkiD3tLYrTQ5ch/view?usp=drivesdk"
+            "構造化学_第6回_録音.m4a": "https://drive.google.com/file/d/1g8rscZudT4VIduOjEPgkiD3tLYrTQ5ch/view?usp=drivesdk",
+            "構造第６回.pdf": "https://drive.google.com/file/d/18aTHiGgSqD_8U8UGoYEstiAivldDkHa2/view?usp=drivesdk",
+            "第6回構造化学_ミニテスト.pdf": "https://drive.google.com/file/d/1Rg2PM1gRcBL9t86eNFp9cSxDgFfDpXrq/view?usp=drivesdk"
           }
         },
         {
@@ -482,13 +501,23 @@
             "構造　第7回.m4a",
             "構造　第7回.txt",
             "構造　第7回_replay.html",
-            "構造　第7回_timestamped.txt"
+            "構造　第7回_timestamped.txt",
+            "構造７回.pdf",
+            "構造　ミニテスト７.pdf",
+            "構造化学_第7回_文字起こし_訂正Log.csv",
+            "構造化学_第7回_文字起こし（用語校訂版・タイムスタンプ付き）.txt",
+            "構造化学_第7回_文字起こし（用語校訂版）.txt"
           ],
           "file_links": {
             "構造　第7回.m4a": "https://drive.google.com/file/d/1TGLg2OrrfguN-xLNidPSiAkrq8BnmDnS/view?usp=drivesdk",
             "構造　第7回.txt": "https://drive.google.com/file/d/1vGBEeew3T00Ml2OSfzAvG1lqypPdmK6s/view?usp=drivesdk",
             "構造　第7回_replay.html": "https://drive.google.com/file/d/1-2fMP6yCnSyZXlM6yr5ozU-Ya3cFatot/view?usp=drivesdk",
-            "構造　第7回_timestamped.txt": "https://drive.google.com/file/d/12OOJaiBh_kkPg4yHRBct4je3qv_7tsra/view?usp=drivesdk"
+            "構造　第7回_timestamped.txt": "https://drive.google.com/file/d/12OOJaiBh_kkPg4yHRBct4je3qv_7tsra/view?usp=drivesdk",
+            "構造７回.pdf": "https://drive.google.com/file/d/1Y43YLCkXAZGFRDE0EwghdZvA5aBfO4E7/view?usp=drivesdk",
+            "構造　ミニテスト７.pdf": "https://drive.google.com/file/d/13jkafsH3L9J4Dz1v0ruGPKrrhWICHfnl/view?usp=drivesdk",
+            "構造化学_第7回_文字起こし_訂正Log.csv": "https://drive.google.com/file/d/1N9ebCesBMeT0bGdtpfvhrcrmJH1MmlPD/view?usp=drivesdk",
+            "構造化学_第7回_文字起こし（用語校訂版・タイムスタンプ付き）.txt": "https://drive.google.com/file/d/1iQowauBe0s1z7Dss9b8FdQ7LNJyq3uvS/view?usp=drivesdk",
+            "構造化学_第7回_文字起こし（用語校訂版）.txt": "https://drive.google.com/file/d/1UTnUVZFQRcwHnf6WVxjUUNg10ccEyxLW/view?usp=drivesdk"
           }
         },
         {
@@ -497,13 +526,23 @@
             "構造　第8回.m4a",
             "構造　第8回.txt",
             "構造　第8回_replay.html",
-            "構造　第8回_timestamped.txt"
+            "構造　第8回_timestamped.txt",
+            "構造　８回.pdf",
+            "構造　ミニテスト8.pdf",
+            "構造化学_第8回_文字起こし_訂正Log.csv",
+            "構造化学_第8回_文字起こし（用語校訂版・タイムスタンプ付き）.txt",
+            "構造化学_第8回_文字起こし（用語校訂版）.txt"
           ],
           "file_links": {
             "構造　第8回.m4a": "https://drive.google.com/file/d/1NTK4P1_nYwQDHdkYxpqLatbc3TbLFbYm/view?usp=drivesdk",
             "構造　第8回.txt": "https://drive.google.com/file/d/1MxO8Ghdy59vEVdvhc4muBV7Xl_fy9WV_/view?usp=drivesdk",
             "構造　第8回_replay.html": "https://drive.google.com/file/d/1Z-qTBXagl_Qfb7oABdijmV4cCqd__ioT/view?usp=drivesdk",
-            "構造　第8回_timestamped.txt": "https://drive.google.com/file/d/1BdOGQ-8P-g4u2RCVFr21xODwdDAGBrlD/view?usp=drivesdk"
+            "構造　第8回_timestamped.txt": "https://drive.google.com/file/d/1BdOGQ-8P-g4u2RCVFr21xODwdDAGBrlD/view?usp=drivesdk",
+            "構造　８回.pdf": "https://drive.google.com/file/d/1s70t4TFTtsgn9I5OFv-hhGmz1EWu6xfh/view?usp=drivesdk",
+            "構造　ミニテスト8.pdf": "https://drive.google.com/file/d/1Ux3R4L30quzIf9gdNdprNEw62f6ZGi3t/view?usp=drivesdk",
+            "構造化学_第8回_文字起こし_訂正Log.csv": "https://drive.google.com/file/d/15VuhUiZ42b9qblSPOTNK3JkcAWLSzUMd/view?usp=drivesdk",
+            "構造化学_第8回_文字起こし（用語校訂版・タイムスタンプ付き）.txt": "https://drive.google.com/file/d/1P0fBVloZkh4668H0vsLGrRyPrwdH4aJy/view?usp=drivesdk",
+            "構造化学_第8回_文字起こし（用語校訂版）.txt": "https://drive.google.com/file/d/13gMKS32nHCEgIwT5b7Jusew26uNoRvqn/view?usp=drivesdk"
           }
         }
       ]
