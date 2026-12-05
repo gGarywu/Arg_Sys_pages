@@ -4,6 +4,11 @@
     {
       "date": "2026-12-06",
       "title": "資料一覧を更新しました",
+      "description": "追加1件、削除0件、名称・分類・リンク変更0件を反映しました。16分類・643件を掲載しています。"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "資料一覧を更新しました",
       "description": "追加83件、削除0件、名称・分類・リンク変更41件を反映しました。16分類・642件を掲載しています。"
     },
     {
@@ -1843,13 +1848,15 @@
             "薬品構造解析学_後半_構造決定演習問題集（2026年度）.pdf",
             "薬品構造解析学_後半_演習概要・クラス分け・進行方法.pdf",
             "薬品構造解析学_後半_補足資料（UV-Vis吸収帯一覧）.pdf",
-            "薬品構造解析学_後半_補足資料（一置換ベンゼンの1H NMR化学シフト）.pdf"
+            "薬品構造解析学_後半_補足資料（一置換ベンゼンの1H NMR化学シフト）.pdf",
+            "薬品構造解析学_後半_全32問_解答・推定手順.pdf"
           ],
           "file_links": {
             "薬品構造解析学_後半_構造決定演習問題集（2026年度）.pdf": "https://drive.google.com/file/d/1zb777BJOFh-HLOcZiB22PYEftQ9XzGCZ/view?usp=drivesdk",
             "薬品構造解析学_後半_演習概要・クラス分け・進行方法.pdf": "https://drive.google.com/file/d/1oM7itCXy7ULSuB1ACNtDVjRLKNEDhBZw/view?usp=drivesdk",
             "薬品構造解析学_後半_補足資料（UV-Vis吸収帯一覧）.pdf": "https://drive.google.com/file/d/195kXFtnIMjLn-fKUrIaM3ckBPGvWo2nT/view?usp=drivesdk",
-            "薬品構造解析学_後半_補足資料（一置換ベンゼンの1H NMR化学シフト）.pdf": "https://drive.google.com/file/d/1gC0nItA3Ul6ikrmLuUwmBkJ17vsBQGkv/view?usp=drivesdk"
+            "薬品構造解析学_後半_補足資料（一置換ベンゼンの1H NMR化学シフト）.pdf": "https://drive.google.com/file/d/1gC0nItA3Ul6ikrmLuUwmBkJ17vsBQGkv/view?usp=drivesdk",
+            "薬品構造解析学_後半_全32問_解答・推定手順.pdf": "https://drive.google.com/file/d/1v3wDQQ5WlqDk_aMVwn6lGl7-crKVsXdC/view?usp=drivesdk"
           }
         }
       ]
