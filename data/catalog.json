@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-15",
   "whats_new": [
+    {
+      "date": "2026-12-15",
+      "title": "資料一覧を更新しました",
+      "description": "追加78件、削除0件、名称・分類・リンク変更0件を反映しました。16分類・721件を掲載しています。"
+    },
     {
       "date": "2026-12-06",
       "title": "資料一覧を更新しました",
@@ -212,6 +217,44 @@
             "医薬品化学_第8回_創薬標的分子としての受容体.pdf": "https://drive.google.com/file/d/1KN2jOG4zHhUBlSgt29xgRMwSVyXirK1b/view?usp=drivesdk",
             "医薬品化学_第8回_録音.m4a": "https://drive.google.com/file/d/1FtZzjG9PHN_LJxEzsA7akxmAxvRu4kvV/view?usp=drivesdk"
           }
+        },
+        {
+          "name": "共通",
+          "files": [
+            "医薬品化学_共通_授業日程変更（1月12日休講・1月26日第14・15回）.pdf"
+          ],
+          "file_links": {
+            "医薬品化学_共通_授業日程変更（1月12日休講・1月26日第14・15回）.pdf": "https://drive.google.com/file/d/1UXrpe7QqcRizE_6Ri9Qy_0IZS8ooErku/view?usp=drivesdk"
+          }
+        },
+        {
+          "name": "第9回",
+          "files": [
+            "医薬品化学_第9回_創薬手順・LBDD・QSAR・SGLT2阻害薬.pdf",
+            "医薬品化学_第9回_録音.m4a"
+          ],
+          "file_links": {
+            "医薬品化学_第9回_創薬手順・LBDD・QSAR・SGLT2阻害薬.pdf": "https://drive.google.com/file/d/15H39QQmrFGWJF_ADM4OabAiHhXpUrX75/view?usp=drivesdk",
+            "医薬品化学_第9回_録音.m4a": "https://drive.google.com/file/d/1IWmZsiZ5zsuaD03JYKedkTt16dVofPZ5/view?usp=drivesdk"
+          }
+        },
+        {
+          "name": "第10回",
+          "files": [
+            "医薬品化学_第10回_Lipinskiの法則（Rule of Five）.pdf"
+          ],
+          "file_links": {
+            "医薬品化学_第10回_Lipinskiの法則（Rule of Five）.pdf": "https://drive.google.com/file/d/1nhskCWypm0QMSyKO_uBzV0CZWoQeH1Tv/view?usp=drivesdk"
+          }
+        },
+        {
+          "name": "第14-15回",
+          "files": [
+            "医薬品化学_第14-15回_医薬品開発グループ発表・提出要領.pdf"
+          ],
+          "file_links": {
+            "医薬品化学_第14-15回_医薬品開発グループ発表・提出要領.pdf": "https://drive.google.com/file/d/1RnikkfCoNCSqeQ27nA4Ln7FhLrgWmaiN/view?usp=drivesdk"
+          }
         }
       ]
     },
@@ -347,11 +390,32 @@
           "name": "第8回",
           "files": [
             "衛生化学1_第8回_録音.m4a",
-            "衛生化学1_第8回_録音（2）.m4a"
+            "衛生化学1_第8回_録音（2）.m4a",
+            "衛生化学1_第8回_文字起こし.txt",
+            "衛生化学1_第8回_文字起こし（2）.txt",
+            "衛生化学1_第8回_文字起こし（2）（タイムスタンプ付き）.txt",
+            "衛生化学1_第8回_文字起こし（2）（再生HTML）.html",
+            "衛生化学1_第8回_文字起こし（タイムスタンプ付き）.txt",
+            "衛生化学1_第8回_文字起こし（再生HTML）.html"
           ],
           "file_links": {
             "衛生化学1_第8回_録音.m4a": "https://drive.google.com/file/d/1B6F0TuIsRrjF6jzUgnOVP6xSMUd9W_2g/view?usp=drivesdk",
-            "衛生化学1_第8回_録音（2）.m4a": "https://drive.google.com/file/d/19bve5BEDENotuBspn0b89eCishIPGuUz/view?usp=drivesdk"
+            "衛生化学1_第8回_録音（2）.m4a": "https://drive.google.com/file/d/19bve5BEDENotuBspn0b89eCishIPGuUz/view?usp=drivesdk",
+            "衛生化学1_第8回_文字起こし.txt": "https://drive.google.com/file/d/1GrERRwqZnyx7F1qgMAu4pUzVRhmthP1c/view?usp=drivesdk",
+            "衛生化学1_第8回_文字起こし（2）.txt": "https://drive.google.com/file/d/1T75KE9UHb283ssf6AZfBUKvmF9jA-hnt/view?usp=drivesdk",
+            "衛生化学1_第8回_文字起こし（2）（タイムスタンプ付き）.txt": "https://drive.google.com/file/d/1ue6-UooezJmTVpJ9PFyJUh29LbcI-VFT/view?usp=drivesdk",
+            "衛生化学1_第8回_文字起こし（2）（再生HTML）.html": "https://drive.google.com/file/d/1b-g3rVsPB8G13m3eF-MNi5NOdpeAVe5x/view?usp=drivesdk",
+            "衛生化学1_第8回_文字起こし（タイムスタンプ付き）.txt": "https://drive.google.com/file/d/1zFf4CNi9Yr78LEYoJ5yXuVRUloFhEQ4I/view?usp=drivesdk",
+            "衛生化学1_第8回_文字起こし（再生HTML）.html": "https://drive.google.com/file/d/1pv9dw1KxcFHMckAdQ5XeU4882I6xxpWv/view?usp=drivesdk"
+          }
+        },
+        {
+          "name": "第9回",
+          "files": [
+            "衛生化学1_第9回_録音.m4a"
+          ],
+          "file_links": {
+            "衛生化学1_第9回_録音.m4a": "https://drive.google.com/file/d/1jTLvDGZ7-WmdYVQI_SUYm_deYOLtLxIq/view?usp=drivesdk"
           }
         }
       ]
@@ -577,6 +641,15 @@
             "構造化学_第8回_文字起こし（再生HTML）.html": "https://drive.google.com/file/d/1Z-qTBXagl_Qfb7oABdijmV4cCqd__ioT/view?usp=drivesdk",
             "構造化学_第8回_講義資料（2026年度）.pdf": "https://drive.google.com/file/d/1s70t4TFTtsgn9I5OFv-hhGmz1EWu6xfh/view?usp=drivesdk",
             "構造化学_第8回_録音.m4a": "https://drive.google.com/file/d/1NTK4P1_nYwQDHdkYxpqLatbc3TbLFbYm/view?usp=drivesdk"
+          }
+        },
+        {
+          "name": "第10回",
+          "files": [
+            "構造化学_第10回_録音.m4a"
+          ],
+          "file_links": {
+            "構造化学_第10回_録音.m4a": "https://drive.google.com/file/d/1OEyA9Dw5hkgKigE28awS6KQ_DyhNTOPD/view?usp=drivesdk"
           }
         }
       ]
@@ -834,7 +907,8 @@
             "生化学4_第4回_補足資料（ATP合成酵素の回転機構・ベーシック生化学p154-155）.pdf",
             "生化学4_第4回_補足資料（ベーシック生化学p155）.pdf",
             "生化学4_第4回_補足資料（ルビスコ・炭酸固定とATP・NADPH）.pdf",
-            "生化学4_第4回_電子伝達・酸化的リン酸化・ペントースリン酸回路.pdf"
+            "生化学4_第4回_電子伝達・酸化的リン酸化・ペントースリン酸回路.pdf",
+            "生化学4_第4回_講義資料.pdf"
           ],
           "file_links": {
             "生化学4_第4回_ATP合成酵素の構造（PDB 8FL8）.pdf": "https://drive.google.com/file/d/1yYM1oUHWbqMPRv3MTw2G9L3eXueu8fG7/view?usp=drivesdk",
@@ -844,25 +918,60 @@
             "生化学4_第4回_補足資料（ATP合成酵素の回転機構・ベーシック生化学p154-155）.pdf": "https://drive.google.com/file/d/1XoEZ5Vq0BunwpVCNLnUWs1IY4Fdo74Mv/view?usp=drivesdk",
             "生化学4_第4回_補足資料（ベーシック生化学p155）.pdf": "https://drive.google.com/file/d/1GYJdghsQQjVTzksgJ2Cz_S0sBjVSoCWD/view?usp=drivesdk",
             "生化学4_第4回_補足資料（ルビスコ・炭酸固定とATP・NADPH）.pdf": "https://drive.google.com/file/d/1eNMYZHBHBxdxA_gcbbYKvc3KBshLLRX1/view?usp=drivesdk",
-            "生化学4_第4回_電子伝達・酸化的リン酸化・ペントースリン酸回路.pdf": "https://drive.google.com/file/d/10iQc-NpT6btbo6BKz4ysCnK_CWEqM9it/view?usp=drivesdk"
+            "生化学4_第4回_電子伝達・酸化的リン酸化・ペントースリン酸回路.pdf": "https://drive.google.com/file/d/10iQc-NpT6btbo6BKz4ysCnK_CWEqM9it/view?usp=drivesdk",
+            "生化学4_第4回_講義資料.pdf": "https://drive.google.com/file/d/1iczxfSAegCi3HDHHC_rw7ghkCWEZzkJ2/view?usp=drivesdk"
           }
         },
         {
           "name": "第8回",
           "files": [
-            "生化学4_第8回_録音.m4a"
+            "生化学4_第8回_録音.m4a",
+            "生化学4_第8回_文字起こし.txt",
+            "生化学4_第8回_文字起こし（タイムスタンプ付き）.txt",
+            "生化学4_第8回_文字起こし（再生HTML）.html"
           ],
           "file_links": {
-            "生化学4_第8回_録音.m4a": "https://drive.google.com/file/d/1UrTzxmg_hVH7BzVzQ1SwVNPkgP2cWgGJ/view?usp=drivesdk"
+            "生化学4_第8回_録音.m4a": "https://drive.google.com/file/d/1UrTzxmg_hVH7BzVzQ1SwVNPkgP2cWgGJ/view?usp=drivesdk",
+            "生化学4_第8回_文字起こし.txt": "https://drive.google.com/file/d/1_F2Px1dP6-wG8rRTZ8hmr2lCsWIfkJTm/view?usp=drivesdk",
+            "生化学4_第8回_文字起こし（タイムスタンプ付き）.txt": "https://drive.google.com/file/d/12P5DLGNLIwciiYvKrKoXNxv5NVBQJuYZ/view?usp=drivesdk",
+            "生化学4_第8回_文字起こし（再生HTML）.html": "https://drive.google.com/file/d/1lWsfXl0s7BSBZmsiT2MRJRR_MTt7qNtd/view?usp=drivesdk"
           }
         },
         {
           "name": "第9回",
           "files": [
-            "生化学4_第9回_録音.m4a"
+            "生化学4_第9回_録音.m4a",
+            "生化学4_第9回_文字起こし.txt",
+            "生化学4_第9回_文字起こし（タイムスタンプ付き）.txt",
+            "生化学4_第9回_文字起こし（再生HTML）.html"
           ],
           "file_links": {
-            "生化学4_第9回_録音.m4a": "https://drive.google.com/file/d/1F3S7ylLZf63EzYKOZGq2Qi-8VRbbt4fy/view?usp=drivesdk"
+            "生化学4_第9回_録音.m4a": "https://drive.google.com/file/d/1F3S7ylLZf63EzYKOZGq2Qi-8VRbbt4fy/view?usp=drivesdk",
+            "生化学4_第9回_文字起こし.txt": "https://drive.google.com/file/d/1MQ2bLQDdRd58kA_LVvlZggJB1NN53I0o/view?usp=drivesdk",
+            "生化学4_第9回_文字起こし（タイムスタンプ付き）.txt": "https://drive.google.com/file/d/11ezGoVDF8H1HXkgzSFO8e7CLn40vq8Nq/view?usp=drivesdk",
+            "生化学4_第9回_文字起こし（再生HTML）.html": "https://drive.google.com/file/d/1PaXA9Tqj2ZegY3AwuxX_AaUonFS5JtgC/view?usp=drivesdk"
+          }
+        },
+        {
+          "name": "第10回",
+          "files": [
+            "生化学4_第10回_録音.m4a"
+          ],
+          "file_links": {
+            "生化学4_第10回_録音.m4a": "https://drive.google.com/file/d/1H4YVyGrTTOfl6CALC5iEYtre8HL56EVu/view?usp=drivesdk"
+          }
+        },
+        {
+          "name": "第11回",
+          "files": [
+            "生化学4_第11回_参考資料（GLP-1受容体作動薬・セマグルチド）.pdf",
+            "生化学4_第11回_血糖調節・インスリン・グルカゴン・インクレチン.pdf",
+            "生化学4_第11回_録音.m4a"
+          ],
+          "file_links": {
+            "生化学4_第11回_参考資料（GLP-1受容体作動薬・セマグルチド）.pdf": "https://drive.google.com/file/d/16rzedMmxUFWaKNPcCuJI6zDiPr9rF0mP/view?usp=drivesdk",
+            "生化学4_第11回_血糖調節・インスリン・グルカゴン・インクレチン.pdf": "https://drive.google.com/file/d/1xBrteKu1Wl3POUkVmjrc32XeACP4aYU5/view?usp=drivesdk",
+            "生化学4_第11回_録音.m4a": "https://drive.google.com/file/d/11EIt04Y66flA2jdeqFMv4olK4qzmn3ht/view?usp=drivesdk"
           }
         }
       ]
@@ -937,10 +1046,12 @@
         {
           "name": "項目3_カラムクロマトグラフィー",
           "files": [
-            "創薬化学実習1_項目3_カラムクロマトグラフィー・TLC.pdf"
+            "創薬化学実習1_項目3_カラムクロマトグラフィー・TLC.pdf",
+            "創薬化学実習1_項目3_フェノールのニトロ化（1日目・芳香族求電子置換）.pdf"
           ],
           "file_links": {
-            "創薬化学実習1_項目3_カラムクロマトグラフィー・TLC.pdf": "https://drive.google.com/file/d/17VWNEViYKF0TwH2kiWFDyw7R38_h5yG4/view?usp=drivesdk"
+            "創薬化学実習1_項目3_カラムクロマトグラフィー・TLC.pdf": "https://drive.google.com/file/d/17VWNEViYKF0TwH2kiWFDyw7R38_h5yG4/view?usp=drivesdk",
+            "創薬化学実習1_項目3_フェノールのニトロ化（1日目・芳香族求電子置換）.pdf": "https://drive.google.com/file/d/1AfzZ3NIDyHYq-CmezVxRF2XDDcYFMYOf/view?usp=drivesdk"
           }
         },
         {
@@ -988,10 +1099,16 @@
         {
           "name": "項目8_ケタール合成",
           "files": [
-            "創薬化学実習1_項目8_ケタール合成（1日目・酸触媒アセタール化）.pdf"
+            "創薬化学実習1_項目8_ケタール合成（1日目・酸触媒アセタール化）.pdf",
+            "創薬化学実習1_項目8_8-1 アセト酢酸エチルのケタール化・蒸留（配布資料）.pdf",
+            "創薬化学実習1_項目8_8-2 Grignard反応（2日目）.pdf",
+            "創薬化学実習1_項目8_8-3 脱ケタール化（3日目）.pdf"
           ],
           "file_links": {
-            "創薬化学実習1_項目8_ケタール合成（1日目・酸触媒アセタール化）.pdf": "https://drive.google.com/file/d/1wkEGxHSu3HJHKbevLwgScSsYGE4CMOu1/view?usp=drivesdk"
+            "創薬化学実習1_項目8_ケタール合成（1日目・酸触媒アセタール化）.pdf": "https://drive.google.com/file/d/1wkEGxHSu3HJHKbevLwgScSsYGE4CMOu1/view?usp=drivesdk",
+            "創薬化学実習1_項目8_8-1 アセト酢酸エチルのケタール化・蒸留（配布資料）.pdf": "https://drive.google.com/file/d/1mJgID1EWekFgMNr9xkDJlAelQSFC5HS9/view?usp=drivesdk",
+            "創薬化学実習1_項目8_8-2 Grignard反応（2日目）.pdf": "https://drive.google.com/file/d/1pfinGLqvoWnezD197B3Vg2ARQVuS7l2G/view?usp=drivesdk",
+            "創薬化学実習1_項目8_8-3 脱ケタール化（3日目）.pdf": "https://drive.google.com/file/d/1JSYjFTnIFpOq50_qwfxKUe3CtWlFBbM5/view?usp=drivesdk"
           }
         }
       ]
@@ -1099,11 +1216,17 @@
           "name": "第7回",
           "files": [
             "物理化学2_第7回_ハイドロゲルの粘弾性・レオロジー.pdf",
-            "物理化学2_第7回_録音.m4a"
+            "物理化学2_第7回_録音.m4a",
+            "物理化学2_第7回_文字起こし.txt",
+            "物理化学2_第7回_文字起こし（タイムスタンプ付き）.txt",
+            "物理化学2_第7回_文字起こし（再生HTML）.html"
           ],
           "file_links": {
             "物理化学2_第7回_ハイドロゲルの粘弾性・レオロジー.pdf": "https://drive.google.com/file/d/1oYmCBu-5poLTrC90NvXN8XyA-oUMRuvP/view?usp=drivesdk",
-            "物理化学2_第7回_録音.m4a": "https://drive.google.com/file/d/1bd3yXhQ_CGmccXyfiWqwgzbWpStraCmR/view?usp=drivesdk"
+            "物理化学2_第7回_録音.m4a": "https://drive.google.com/file/d/1bd3yXhQ_CGmccXyfiWqwgzbWpStraCmR/view?usp=drivesdk",
+            "物理化学2_第7回_文字起こし.txt": "https://drive.google.com/file/d/1j8fjQz5e2dL-CiMx27EfYYs9FE2vMLzt/view?usp=drivesdk",
+            "物理化学2_第7回_文字起こし（タイムスタンプ付き）.txt": "https://drive.google.com/file/d/1AuP3XQn7zCk903BysZZi0fWqR0wXIYMN/view?usp=drivesdk",
+            "物理化学2_第7回_文字起こし（再生HTML）.html": "https://drive.google.com/file/d/1aGP3M6MGc_IzBx-3qAY7QSLaFvHGPSkj/view?usp=drivesdk"
           }
         },
         {
@@ -1111,12 +1234,18 @@
           "files": [
             "物理化学2_第8回_ハイドロゲルの製剤材料としての利用.pdf",
             "物理化学2_第8回_演習問題（アンドレードの式）.pdf",
-            "物理化学2_第8回_録音.m4a"
+            "物理化学2_第8回_録音.m4a",
+            "物理化学2_第8回_文字起こし.txt",
+            "物理化学2_第8回_文字起こし（タイムスタンプ付き）.txt",
+            "物理化学2_第8回_文字起こし（再生HTML）.html"
           ],
           "file_links": {
             "物理化学2_第8回_ハイドロゲルの製剤材料としての利用.pdf": "https://drive.google.com/file/d/1b-h6YtEGYD_T50qhTO7asBDv3F5LXJeI/view?usp=drivesdk",
             "物理化学2_第8回_演習問題（アンドレードの式）.pdf": "https://drive.google.com/file/d/1Xmj5Y2NtGzhldUCWO9HBPYf6oma9yGb0/view?usp=drivesdk",
-            "物理化学2_第8回_録音.m4a": "https://drive.google.com/file/d/1bClsLk3Vu8BgL87ZVcZJsQojPUOYemuf/view?usp=drivesdk"
+            "物理化学2_第8回_録音.m4a": "https://drive.google.com/file/d/1bClsLk3Vu8BgL87ZVcZJsQojPUOYemuf/view?usp=drivesdk",
+            "物理化学2_第8回_文字起こし.txt": "https://drive.google.com/file/d/1y2ZMYGXJjWW0UnTAqLm1byk5tozd4VfY/view?usp=drivesdk",
+            "物理化学2_第8回_文字起こし（タイムスタンプ付き）.txt": "https://drive.google.com/file/d/1C1PiOpW33nF1eNZ6lHqGC9Q4X6lPWWdn/view?usp=drivesdk",
+            "物理化学2_第8回_文字起こし（再生HTML）.html": "https://drive.google.com/file/d/1XKa4qfCPH4Pc6L417_tQd01A1AHIPmdz/view?usp=drivesdk"
           }
         },
         {
@@ -1133,12 +1262,29 @@
           "files": [
             "物理化学2_第9回_拡散・溶解速度・沈降速度.pdf",
             "物理化学2_第9回_演習問題・解答（Fickの第一法則）.pdf",
-            "物理化学2_第9回_録音.m4a"
+            "物理化学2_第9回_録音.m4a",
+            "物理化学2_第9回_文字起こし.txt",
+            "物理化学2_第9回_文字起こし（タイムスタンプ付き）.txt",
+            "物理化学2_第9回_文字起こし（再生HTML）.html"
           ],
           "file_links": {
             "物理化学2_第9回_拡散・溶解速度・沈降速度.pdf": "https://drive.google.com/file/d/1Fnpl0NmQNmVXLOtSK98MbWZB0hWJuefW/view?usp=drivesdk",
             "物理化学2_第9回_演習問題・解答（Fickの第一法則）.pdf": "https://drive.google.com/file/d/1EGc73Uza5FFNzb0otYsGy8LtGohnXQE5/view?usp=drivesdk",
-            "物理化学2_第9回_録音.m4a": "https://drive.google.com/file/d/1kjWjVBdqCNsiiOuF-KGHl5LkZSMTqiWR/view?usp=drivesdk"
+            "物理化学2_第9回_録音.m4a": "https://drive.google.com/file/d/1kjWjVBdqCNsiiOuF-KGHl5LkZSMTqiWR/view?usp=drivesdk",
+            "物理化学2_第9回_文字起こし.txt": "https://drive.google.com/file/d/13iG-3Joo4coRdBpi7ngBhePGH3bB2quD/view?usp=drivesdk",
+            "物理化学2_第9回_文字起こし（タイムスタンプ付き）.txt": "https://drive.google.com/file/d/1C87l1imn3TiGiE1fkscFjxDrgdIg78BX/view?usp=drivesdk",
+            "物理化学2_第9回_文字起こし（再生HTML）.html": "https://drive.google.com/file/d/1LuroG-n6EIguYzytzTk0zeoS_fxj54Yg/view?usp=drivesdk"
+          }
+        },
+        {
+          "name": "第10回",
+          "files": [
+            "物理化学2_第10回_溶出・溶解速度式（Noyes–Whitney・Hixson–Crowell・Higuchi）.pdf",
+            "物理化学2_第10回_演習問題（レオロジー・高分子溶液）.pdf"
+          ],
+          "file_links": {
+            "物理化学2_第10回_溶出・溶解速度式（Noyes–Whitney・Hixson–Crowell・Higuchi）.pdf": "https://drive.google.com/file/d/19TV5frAYsSvdwCipMy_3zcSaysGbzWn9/view?usp=drivesdk",
+            "物理化学2_第10回_演習問題（レオロジー・高分子溶液）.pdf": "https://drive.google.com/file/d/1p9yVr-vAtI8T-8xSFhvqpxZk5LtqDNQb/view?usp=drivesdk"
           }
         }
       ]
@@ -1261,33 +1407,64 @@
           "name": "第7回",
           "files": [
             "分析化学2_第7回_クロマトグラフィーの基礎IV（GC）.pdf",
-            "分析化学2_第7回_録音.m4a"
+            "分析化学2_第7回_録音.m4a",
+            "分析化学2_第7回_文字起こし.txt",
+            "分析化学2_第7回_文字起こし（タイムスタンプ付き）.txt",
+            "分析化学2_第7回_文字起こし（再生HTML）.html"
           ],
           "file_links": {
             "分析化学2_第7回_クロマトグラフィーの基礎IV（GC）.pdf": "https://drive.google.com/file/d/1qKCx1xGpqFrpfPy3Re4yMJAQIoVVkhX8/view?usp=drivesdk",
-            "分析化学2_第7回_録音.m4a": "https://drive.google.com/file/d/1QHiulsaxlrknJPMLSZuV67XVQeagGyjy/view?usp=drivesdk"
+            "分析化学2_第7回_録音.m4a": "https://drive.google.com/file/d/1QHiulsaxlrknJPMLSZuV67XVQeagGyjy/view?usp=drivesdk",
+            "分析化学2_第7回_文字起こし.txt": "https://drive.google.com/file/d/1fgRFXQZ-LIyiavEyBsQEcy1WNLdeqZeV/view?usp=drivesdk",
+            "分析化学2_第7回_文字起こし（タイムスタンプ付き）.txt": "https://drive.google.com/file/d/1wGc-UwPi1Na7X7JWHkKbpEgkYqdehoZC/view?usp=drivesdk",
+            "分析化学2_第7回_文字起こし（再生HTML）.html": "https://drive.google.com/file/d/1PE6CaDkH1ZQ6JaWxPOtEOJNNfQuYdJlO/view?usp=drivesdk"
           }
         },
         {
           "name": "第8回",
           "files": [
             "分析化学2_第8回_クロマトグラフィーの基礎V（パラメーター・TLC・応用）.pdf",
-            "分析化学2_第8回_録音.m4a"
+            "分析化学2_第8回_録音.m4a",
+            "分析化学2_第8回_文字起こし.txt",
+            "分析化学2_第8回_文字起こし（タイムスタンプ付き）.txt",
+            "分析化学2_第8回_文字起こし（再生HTML）.html"
           ],
           "file_links": {
             "分析化学2_第8回_クロマトグラフィーの基礎V（パラメーター・TLC・応用）.pdf": "https://drive.google.com/file/d/1No329D8r8_FlA8ib_jCuwK1EpVhox0Ho/view?usp=drivesdk",
-            "分析化学2_第8回_録音.m4a": "https://drive.google.com/file/d/1in-bep6NQg83hKxc6U0X8SxAllDnwZN5/view?usp=drivesdk"
+            "分析化学2_第8回_録音.m4a": "https://drive.google.com/file/d/1in-bep6NQg83hKxc6U0X8SxAllDnwZN5/view?usp=drivesdk",
+            "分析化学2_第8回_文字起こし.txt": "https://drive.google.com/file/d/1xi4qRODlctu0-5t_ldJAoAVPb7elDnD9/view?usp=drivesdk",
+            "分析化学2_第8回_文字起こし（タイムスタンプ付き）.txt": "https://drive.google.com/file/d/1zsb4cBzGZVqd0hYb_M-9WxOkhd3Wl-vj/view?usp=drivesdk",
+            "分析化学2_第8回_文字起こし（再生HTML）.html": "https://drive.google.com/file/d/1Az_O5ex_w5aVwVUFMggnxAuQQPzZdlgy/view?usp=drivesdk"
           }
         },
         {
           "name": "第9回",
           "files": [
             "分析化学2_第9回_有機物確認試験I（誘導体化）.pdf",
-            "分析化学2_第9回_録音.m4a"
+            "分析化学2_第9回_録音.m4a",
+            "分析化学2_第9回_文字起こし.txt",
+            "分析化学2_第9回_文字起こし（タイムスタンプ付き）.txt",
+            "分析化学2_第9回_文字起こし（再生HTML）.html"
           ],
           "file_links": {
             "分析化学2_第9回_有機物確認試験I（誘導体化）.pdf": "https://drive.google.com/file/d/1Wim97BKkvdGYJg4Br8ZFc4mdvEWEBWby/view?usp=drivesdk",
-            "分析化学2_第9回_録音.m4a": "https://drive.google.com/file/d/1WwGBWYhko_HFHtg1Gf1ADjuOxAmOx-U2/view?usp=drivesdk"
+            "分析化学2_第9回_録音.m4a": "https://drive.google.com/file/d/1WwGBWYhko_HFHtg1Gf1ADjuOxAmOx-U2/view?usp=drivesdk",
+            "分析化学2_第9回_文字起こし.txt": "https://drive.google.com/file/d/1rZXxwU2Oo56Rd0R83E-HHE1s_4WzNUuo/view?usp=drivesdk",
+            "分析化学2_第9回_文字起こし（タイムスタンプ付き）.txt": "https://drive.google.com/file/d/1Vf-4pR5Z5v5OjEXtyjCTTbYaF0L7ud53/view?usp=drivesdk",
+            "分析化学2_第9回_文字起こし（再生HTML）.html": "https://drive.google.com/file/d/1C8wgfh8pX21BCTR4XylTGmCX6Z5UpRgT/view?usp=drivesdk"
+          }
+        },
+        {
+          "name": "第10回",
+          "files": [
+            "分析化学2_第10回_有機物確認試験II（官能基別の呈色・確認反応一覧）.pdf",
+            "分析化学2_第10回_有機物確認試験II（講義資料）.pdf",
+            "分析化学2_第10回_録音.m4a"
+          ],
+          "file_links": {
+            "分析化学2_第10回_有機物確認試験II（官能基別の呈色・確認反応一覧）.pdf": "https://drive.google.com/file/d/1K4QOetiW2ZPod7ioUyq6skPPGUUOEE-u/view?usp=drivesdk",
+            "分析化学2_第10回_有機物確認試験II（講義資料）.pdf": "https://drive.google.com/file/d/1J0glEHkD-D06ktJxDVifOzG0XIh-E0hI/view?usp=drivesdk",
+            "分析化学2_第10回_録音.m4a": "https://drive.google.com/file/d/1wE6Dq7SDi-TwuKLd1CLGX9docbKxYqLJ/view?usp=drivesdk"
           }
         }
       ]
@@ -1419,22 +1596,34 @@
           "name": "第8回",
           "files": [
             "放射化学_第8回_講義資料.pdf",
-            "放射化学_第8回_録音.m4a"
+            "放射化学_第8回_録音.m4a",
+            "放射化学_第8回_文字起こし.txt",
+            "放射化学_第8回_文字起こし（タイムスタンプ付き）.txt",
+            "放射化学_第8回_文字起こし（再生HTML）.html"
           ],
           "file_links": {
             "放射化学_第8回_講義資料.pdf": "https://drive.google.com/file/d/1AeqnjwzXwjtq9z8WmvgkkE69a5sA0WDD/view?usp=drivesdk",
-            "放射化学_第8回_録音.m4a": "https://drive.google.com/file/d/10vlbq5VsGVM3aj34XVWd6KzUdDWPKRyb/view?usp=drivesdk"
+            "放射化学_第8回_録音.m4a": "https://drive.google.com/file/d/10vlbq5VsGVM3aj34XVWd6KzUdDWPKRyb/view?usp=drivesdk",
+            "放射化学_第8回_文字起こし.txt": "https://drive.google.com/file/d/1MzbEaD6m2WfBL96jn-KjAZBWGUKCfPB0/view?usp=drivesdk",
+            "放射化学_第8回_文字起こし（タイムスタンプ付き）.txt": "https://drive.google.com/file/d/1KxnWOts8zAsB8pcqWJfy6S4CQWBn83Fq/view?usp=drivesdk",
+            "放射化学_第8回_文字起こし（再生HTML）.html": "https://drive.google.com/file/d/1MjmUHQeV4eYlMhRHTLwB7AemN4YdCx8W/view?usp=drivesdk"
           }
         },
         {
           "name": "第9回",
           "files": [
             "放射化学_第9回_講義資料.pdf",
-            "放射化学_第9回_録音.m4a"
+            "放射化学_第9回_録音.m4a",
+            "放射化学_第9回_文字起こし.txt",
+            "放射化学_第9回_文字起こし（タイムスタンプ付き）.txt",
+            "放射化学_第9回_文字起こし（再生HTML）.html"
           ],
           "file_links": {
             "放射化学_第9回_講義資料.pdf": "https://drive.google.com/file/d/1A1eRZtgrXTySMhLvc8YVhnVKmQL0Yrkp/view?usp=drivesdk",
-            "放射化学_第9回_録音.m4a": "https://drive.google.com/file/d/1jb9UOFOd3YTuv_Egys82LCRvOQXBLWVO/view?usp=drivesdk"
+            "放射化学_第9回_録音.m4a": "https://drive.google.com/file/d/1jb9UOFOd3YTuv_Egys82LCRvOQXBLWVO/view?usp=drivesdk",
+            "放射化学_第9回_文字起こし.txt": "https://drive.google.com/file/d/1sntYtZ3ZjAVr60Sec3PIXizPru5_9oSe/view?usp=drivesdk",
+            "放射化学_第9回_文字起こし（タイムスタンプ付き）.txt": "https://drive.google.com/file/d/1ki_9wsnIs8HiiG7F8MzkoaFgE-UyhFOm/view?usp=drivesdk",
+            "放射化学_第9回_文字起こし（再生HTML）.html": "https://drive.google.com/file/d/1z_IFtM_morHEs9DwkZ0kaFJd4VEpJbcF/view?usp=drivesdk"
           }
         },
         {
@@ -1449,10 +1638,23 @@
         {
           "name": "第10回",
           "files": [
-            "放射化学_第10回_講義資料.pdf"
+            "放射化学_第10回_講義資料.pdf",
+            "放射化学_第10回_録音.m4a"
           ],
           "file_links": {
-            "放射化学_第10回_講義資料.pdf": "https://drive.google.com/file/d/1tsdfsDuB-U5w-cyjfxkql7aFWX6uVPba/view?usp=drivesdk"
+            "放射化学_第10回_講義資料.pdf": "https://drive.google.com/file/d/1tsdfsDuB-U5w-cyjfxkql7aFWX6uVPba/view?usp=drivesdk",
+            "放射化学_第10回_録音.m4a": "https://drive.google.com/file/d/1yM7Y9oue1s7tTilb2nFnUgEe9hEQuXZj/view?usp=drivesdk"
+          }
+        },
+        {
+          "name": "第11回",
+          "files": [
+            "放射化学_第11回_放射性物質の薬学領域への応用・トレーサー実験.pdf",
+            "放射化学_第11回_録音.m4a"
+          ],
+          "file_links": {
+            "放射化学_第11回_放射性物質の薬学領域への応用・トレーサー実験.pdf": "https://drive.google.com/file/d/1RX-Oq5puKOQKsZvdGmWWgcBqYLmcU3Rl/view?usp=drivesdk",
+            "放射化学_第11回_録音.m4a": "https://drive.google.com/file/d/1_FDp5RS9IR2QrvYFm9yvPBrRMn7KgRIU/view?usp=drivesdk"
           }
         }
       ]
@@ -1639,20 +1841,24 @@
           "name": "第9回",
           "files": [
             "薬剤学2_第9回_生理学的薬物速度論・クリアランス.pdf",
-            "薬剤学2_第9回_生理学的薬物速度論・クリアランス（2）.pdf"
+            "薬剤学2_第9回_生理学的薬物速度論・クリアランス（2）.pdf",
+            "薬剤学2_第9回_演習問題解答（生理学的薬物速度論）.pdf"
           ],
           "file_links": {
             "薬剤学2_第9回_生理学的薬物速度論・クリアランス.pdf": "https://drive.google.com/file/d/1OGMCUulzp9Mv9xRBbJaMJFcwcgdkKqk3/view?usp=drivesdk",
-            "薬剤学2_第9回_生理学的薬物速度論・クリアランス（2）.pdf": "https://drive.google.com/file/d/1kVBPvxwnVki2lyAZ9qgb6g-jFXYSA-tv/view?usp=drivesdk"
+            "薬剤学2_第9回_生理学的薬物速度論・クリアランス（2）.pdf": "https://drive.google.com/file/d/1kVBPvxwnVki2lyAZ9qgb6g-jFXYSA-tv/view?usp=drivesdk",
+            "薬剤学2_第9回_演習問題解答（生理学的薬物速度論）.pdf": "https://drive.google.com/file/d/1jDAz8gUpuI2tSwzylYrWdcKgj3ffbTt_/view?usp=drivesdk"
           }
         },
         {
           "name": "第10回",
           "files": [
-            "薬剤学2_第10回_クリアランス理論・バイオアベイラビリティ.pdf"
+            "薬剤学2_第10回_クリアランス理論・バイオアベイラビリティ.pdf",
+            "薬剤学2_第10回_クリアランス理論・バイオアベイラビリティ（同一副本）.pdf"
           ],
           "file_links": {
-            "薬剤学2_第10回_クリアランス理論・バイオアベイラビリティ.pdf": "https://drive.google.com/file/d/1U8MZkbzlnJPvsyjdto_Emia30AUh2HdZ/view?usp=drivesdk"
+            "薬剤学2_第10回_クリアランス理論・バイオアベイラビリティ.pdf": "https://drive.google.com/file/d/1U8MZkbzlnJPvsyjdto_Emia30AUh2HdZ/view?usp=drivesdk",
+            "薬剤学2_第10回_クリアランス理論・バイオアベイラビリティ（同一副本）.pdf": "https://drive.google.com/file/d/1tS8DqMZeaSsGPW35Vx94f6aKuQDTr9j9/view?usp=drivesdk"
           }
         },
         {
@@ -1703,10 +1909,16 @@
         {
           "name": "第8回",
           "files": [
-            "薬剤学2_第8回_録音.m4a"
+            "薬剤学2_第8回_録音.m4a",
+            "薬剤学2_第8回_文字起こし.txt",
+            "薬剤学2_第8回_文字起こし（タイムスタンプ付き）.txt",
+            "薬剤学2_第8回_文字起こし（再生HTML）.html"
           ],
           "file_links": {
-            "薬剤学2_第8回_録音.m4a": "https://drive.google.com/file/d/1Q6HapMUDkJaSWYB5hosizL69iiayYKSD/view?usp=drivesdk"
+            "薬剤学2_第8回_録音.m4a": "https://drive.google.com/file/d/1Q6HapMUDkJaSWYB5hosizL69iiayYKSD/view?usp=drivesdk",
+            "薬剤学2_第8回_文字起こし.txt": "https://drive.google.com/file/d/11vIuKisym0XSNZK1zqfBASOPLvqZo5KG/view?usp=drivesdk",
+            "薬剤学2_第8回_文字起こし（タイムスタンプ付き）.txt": "https://drive.google.com/file/d/1HAtjy8tEa9knwKvLTGkAAhD0HOcLONL7/view?usp=drivesdk",
+            "薬剤学2_第8回_文字起こし（再生HTML）.html": "https://drive.google.com/file/d/1vXV3T2xpGwT26wg5o7U2jv3spqoUS6Sl/view?usp=drivesdk"
           }
         }
       ]
@@ -1827,10 +2039,16 @@
         {
           "name": "第7回",
           "files": [
-            "薬品構造解析学_第7回_録音.m4a"
+            "薬品構造解析学_第7回_録音.m4a",
+            "薬品構造解析学_第7回_文字起こし.txt",
+            "薬品構造解析学_第7回_文字起こし（タイムスタンプ付き）.txt",
+            "薬品構造解析学_第7回_文字起こし（再生HTML）.html"
           ],
           "file_links": {
-            "薬品構造解析学_第7回_録音.m4a": "https://drive.google.com/file/d/1AAC3IlJH3bzkMONsrQfRyDR9GFZCFBam/view?usp=drivesdk"
+            "薬品構造解析学_第7回_録音.m4a": "https://drive.google.com/file/d/1AAC3IlJH3bzkMONsrQfRyDR9GFZCFBam/view?usp=drivesdk",
+            "薬品構造解析学_第7回_文字起こし.txt": "https://drive.google.com/file/d/1GsZXTifguaEhT8QPHwEMvpnzAU7U-ARE/view?usp=drivesdk",
+            "薬品構造解析学_第7回_文字起こし（タイムスタンプ付き）.txt": "https://drive.google.com/file/d/1tZ5ntkMRKDnU5iTTMSI__r9NN3m99v-9/view?usp=drivesdk",
+            "薬品構造解析学_第7回_文字起こし（再生HTML）.html": "https://drive.google.com/file/d/1G-OcQq9czGLmLHf113YLZRR4PiZCij13/view?usp=drivesdk"
           }
         },
         {
@@ -2001,10 +2219,16 @@
         {
           "name": "第7回",
           "files": [
-            "薬理学3_第7回_録音.m4a"
+            "薬理学3_第7回_録音.m4a",
+            "薬理学3_第7回_文字起こし.txt",
+            "薬理学3_第7回_文字起こし（タイムスタンプ付き）.txt",
+            "薬理学3_第7回_文字起こし（再生HTML）.html"
           ],
           "file_links": {
-            "薬理学3_第7回_録音.m4a": "https://drive.google.com/file/d/1eErzbQb1JYEMzNY_ZudgZj_EgLX4DzMG/view?usp=drivesdk"
+            "薬理学3_第7回_録音.m4a": "https://drive.google.com/file/d/1eErzbQb1JYEMzNY_ZudgZj_EgLX4DzMG/view?usp=drivesdk",
+            "薬理学3_第7回_文字起こし.txt": "https://drive.google.com/file/d/1gPOshnXZ5pKidIxELCORu3ONfVwvOs2V/view?usp=drivesdk",
+            "薬理学3_第7回_文字起こし（タイムスタンプ付き）.txt": "https://drive.google.com/file/d/1lHT1hLEurUumyP5vusk-UYWBGMji2asV/view?usp=drivesdk",
+            "薬理学3_第7回_文字起こし（再生HTML）.html": "https://drive.google.com/file/d/1Sj1yH2hXNTyl9f6KOdhsLOqQyi4yTCa9/view?usp=drivesdk"
           }
         },
         {
@@ -2019,10 +2243,21 @@
         {
           "name": "第9回",
           "files": [
-            "薬理学3_第9回_生殖器・皮膚治療薬.pdf"
+            "薬理学3_第9回_生殖器・皮膚治療薬.pdf",
+            "薬理学3_第9回_録音.m4a"
           ],
           "file_links": {
-            "薬理学3_第9回_生殖器・皮膚治療薬.pdf": "https://drive.google.com/file/d/1Q1Ud7MLdK2LZVhHhNKr7bd-uZlc-QxhI/view?usp=drivesdk"
+            "薬理学3_第9回_生殖器・皮膚治療薬.pdf": "https://drive.google.com/file/d/1Q1Ud7MLdK2LZVhHhNKr7bd-uZlc-QxhI/view?usp=drivesdk",
+            "薬理学3_第9回_録音.m4a": "https://drive.google.com/file/d/13nLbtzthwFCiL3zn9ROto-T5rhwdz_jw/view?usp=drivesdk"
+          }
+        },
+        {
+          "name": "第10回",
+          "files": [
+            "薬理学3_第10回_腎臓・泌尿器疾患治療薬.pdf"
+          ],
+          "file_links": {
+            "薬理学3_第10回_腎臓・泌尿器疾患治療薬.pdf": "https://drive.google.com/file/d/1-Cm1i_-1x8af_GED8sgTRZeDhItWLVL4/view?usp=drivesdk"
           }
         }
       ]
@@ -2035,11 +2270,13 @@
           "name": "共通",
           "files": [
             "有機化学4_共通_大講義室座席表（Aパターン）.pdf",
-            "有機化学4_共通_大講義室座席表（Aパターン・中間試験）.pdf"
+            "有機化学4_共通_大講義室座席表（Aパターン・中間試験）.pdf",
+            "有機化学4_共通_中間試験問題・解答例（カルボン酸誘導体・カルボニル縮合）.pdf"
           ],
           "file_links": {
             "有機化学4_共通_大講義室座席表（Aパターン）.pdf": "https://drive.google.com/file/d/15Qf5lKv9O7NZgaspZNq9amcLu--oHucn/view?usp=drivesdk",
-            "有機化学4_共通_大講義室座席表（Aパターン・中間試験）.pdf": "https://drive.google.com/file/d/1Pe2aO-2jbs1Zop9JwPnw7qqT6NJor0bC/view?usp=drivesdk"
+            "有機化学4_共通_大講義室座席表（Aパターン・中間試験）.pdf": "https://drive.google.com/file/d/1Pe2aO-2jbs1Zop9JwPnw7qqT6NJor0bC/view?usp=drivesdk",
+            "有機化学4_共通_中間試験問題・解答例（カルボン酸誘導体・カルボニル縮合）.pdf": "https://drive.google.com/file/d/1_s5Rnae-M73qDasZwVJvjqulMR6t1PBD/view?usp=drivesdk"
           }
         },
         {
@@ -2199,20 +2436,35 @@
           "name": "第8回",
           "files": [
             "有機化学4_第8回_アミン1（命名・構造・性質・求核置換による合成）.pdf",
-            "有機化学4_第8回_アミン1（講義ノート）.pdf"
+            "有機化学4_第8回_アミン1（講義ノート）.pdf",
+            "有機化学4_第8回_課題解答・ヒント（25.38・25.40・25.72）.pdf"
           ],
           "file_links": {
             "有機化学4_第8回_アミン1（命名・構造・性質・求核置換による合成）.pdf": "https://drive.google.com/file/d/13uQ8Jbzqy-EA02FEV02ILJvyt3fivSH1/view?usp=drivesdk",
-            "有機化学4_第8回_アミン1（講義ノート）.pdf": "https://drive.google.com/file/d/1PTRo18QtvHK122P79y18sl2TCuBGl1kE/view?usp=drivesdk"
+            "有機化学4_第8回_アミン1（講義ノート）.pdf": "https://drive.google.com/file/d/1PTRo18QtvHK122P79y18sl2TCuBGl1kE/view?usp=drivesdk",
+            "有機化学4_第8回_課題解答・ヒント（25.38・25.40・25.72）.pdf": "https://drive.google.com/file/d/1PsjqrFq9oMcMq9yfWYULzqujp7TE2YBl/view?usp=drivesdk"
           }
         },
         {
           "name": "第9回",
           "files": [
-            "有機化学4_第9回_録音.m4a"
+            "有機化学4_第9回_録音.m4a",
+            "有機化学4_第9回_アミン2（講義ノート）.pdf",
+            "有機化学4_第9回_アミン2（還元による合成・還元的アミノ化）.pdf"
           ],
           "file_links": {
-            "有機化学4_第9回_録音.m4a": "https://drive.google.com/file/d/1kyFh_wiTFvx8eIbVH0sUDXJziVgLZTrp/view?usp=drivesdk"
+            "有機化学4_第9回_録音.m4a": "https://drive.google.com/file/d/1kyFh_wiTFvx8eIbVH0sUDXJziVgLZTrp/view?usp=drivesdk",
+            "有機化学4_第9回_アミン2（講義ノート）.pdf": "https://drive.google.com/file/d/1LZ1Prc0D2ddcchkMZf76wkq5ZGa0VvpB/view?usp=drivesdk",
+            "有機化学4_第9回_アミン2（還元による合成・還元的アミノ化）.pdf": "https://drive.google.com/file/d/1dghwVrq7vbePVcn3MpI66j0vakt_bv4X/view?usp=drivesdk"
+          }
+        },
+        {
+          "name": "第10回",
+          "files": [
+            "有機化学4_第10回_録音.m4a"
+          ],
+          "file_links": {
+            "有機化学4_第10回_録音.m4a": "https://drive.google.com/file/d/1-ABZeUfApxBXrIs12uSBOIeUcOuP_L9l/view?usp=drivesdk"
           }
         }
       ]
